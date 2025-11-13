@@ -1,0 +1,9 @@
+<div data-controller="task-toggle">
+    <h2 data-task-toggle-target="title" class="font-bold text-3xl">
+        <%= task.title %>
+    </h2>
+    <h6 data-task-toggle-target="title" class="text-lg">
+        <%= task.description %>
+    </h6>
+    <input type="checkbox" data-task-toggle-target="checkbox" data-action="task-toggle#toggle" <%= "checked" if task.completed %>>
+</div>
